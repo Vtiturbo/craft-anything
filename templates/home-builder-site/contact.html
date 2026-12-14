@@ -4,144 +4,146 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact | Your Company</title>
-  <meta name="description" content="Get in touch with Your Company.">
+  <meta name="description" content="Get in touch with Your Company about building your home.">
   <!-- Social sharing preview: replace with your own page title, description and image -->
   <meta property="og:title" content="Contact | Your Company">
-  <meta property="og:description" content="Get in touch with Your Company.">
+  <meta property="og:description" content="Get in touch with Your Company about building your home.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="images/hero-home.svg">
+  <meta property="og:image" content="images/hero-contact.svg">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <!-- Fonts: Geist (body) and Lora (quote) from Google Fonts. Remove this to use system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Lora:ital,wght@0,500;1,400&amp;display=swap">
   <link rel="stylesheet" href="css/theme.css">
   <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <div class="container">
-    <a class="logo" href="index.html">
-      <img src="images/logo.svg" alt="" width="40" height="40">
-      <span>Your Company</span>
-    </a>
-    <nav class="main-nav" aria-label="Main">
+  <a class="logo" href="index.html">
+    <img src="images/logo.svg" alt="" width="96" height="40">
+    <span>Your Company</span>
+  </a>
+  <nav class="main-nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="index.html#gallery">Gallery</a></li>
+      <li><a href="index.html#testimonials">Testimonials</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+      <li><a class="btn btn--brand" href="contact.html">Book a consultation</a></li>
+    </ul>
+  </nav>
+  <details class="menu">
+    <summary aria-label="Menu"><span></span></summary>
+    <nav class="mobile-nav" aria-label="Main">
       <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="index.html#gallery">Gallery</a></li>
-        <li><a href="index.html#testimonials">Testimonials</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
-        <li><a class="btn" href="contact.html">Request a consultation</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="index.html#gallery">Gallery</a></li>
+      <li><a href="index.html#testimonials">Testimonials</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a class="btn btn--brand" href="contact.html">Book a consultation</a></li>
       </ul>
     </nav>
-  </div>
+  </details>
 </header>
 <main id="main">
-<section class="hero hero--short" aria-labelledby="hero-title">
-  <img class="hero__img" src="images/hero-contact.svg" alt="">
-  <div class="container">
-    <div class="hero__content">
-      <span class="eyebrow">Contact</span>
-      <h1 id="hero-title">A headline inviting people to get in touch</h1>
-      <p class="lead">One sentence about what happens after they reach out.</p>
-    </div>
+<section class="page-hero" aria-labelledby="hero-title">
+  <img class="hero__img" src="images/hero-contact.svg" alt="" width="1920" height="800">
+  <div class="wrap">
+    <span class="eyebrow">Contact</span>
+    <h1 id="hero-title" class="display">Your home starts with a conversation</h1>
+    <p class="lead">One sentence inviting people to say where they are and what they want to build.</p>
   </div>
 </section>
 
-<section class="section" aria-labelledby="details-title">
-  <div class="container split">
-    <img src="images/contact-photo.svg" alt="Describe this photo" width="1200" height="900">
-    <div>
-      <h2 id="details-title">Reach us directly</h2>
-      <ul class="contact-list">
-        <li><strong>Email</strong><a href="mailto:hello@yourcompany.com">hello@yourcompany.com</a></li>
-        <li><strong>Phone</strong><a href="tel:+15550100100">(555) 010-0100</a></li>
-        <li><strong>Area served</strong>Your City, ST and the surrounding area</li>
-      </ul>
+<section class="section--small lines" aria-labelledby="contact-title">
+  <div class="wrap">
+    <span class="eyebrow">Get in touch</span>
+    <div class="contact-grid" style="margin-top:60px">
+      <div class="contact-photo">
+        <img src="images/contact-photo.svg" alt="Describe this photo" width="1300" height="1340">
+        <dl class="contact-card">
+          <dt>Email</dt>
+          <dd><a href="mailto:hello@yourcompany.com">hello@yourcompany.com</a></dd>
+          <dt>Phone</dt>
+          <dd><a href="tel:+15550100100">(555) 010-0100</a></dd>
+        </dl>
+      </div>
+      <div class="contact-form">
+        <h2 id="contact-title" class="display">Let&rsquo;s start the conversation</h2>
+        <p class="muted">Where you build, and how people can reach you: by phone, by email or with the form.</p>
+        <!-- Point action at your form handler before going live: see README.md -->
+        <form class="form" action="thank-you.html" method="get">
+          <div class="field field--half">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Jane Smith" required>
+          </div>
+          <div class="field field--half">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="jane@example.com" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 010-0100">
+          </div>
+          <div class="field">
+            <label for="location">Where are you looking to build?</label>
+            <input id="location" name="location" type="text" placeholder="Town, ST">
+          </div>
+          <div class="field">
+            <label for="stage">Where are you in the process?</label>
+            <select id="stage" name="stage">
+              <option value="">Select&hellip;</option>
+              <option>I own land and have a house plan</option>
+              <option>I own land but need a house plan</option>
+              <option>I have a house plan but need land</option>
+              <option>I&rsquo;m still looking for both</option>
+              <option>I&rsquo;m just starting to explore my options</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="project">What type of project are you interested in?</label>
+            <select id="project" name="project">
+              <option value="">Select&hellip;</option>
+              <option>Custom home</option>
+              <option>Semi-custom home</option>
+              <option>Addition or other</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Tell us a little about what you&rsquo;re hoping to build.</label>
+            <textarea id="message" name="message" rows="5" placeholder="Message"></textarea>
+          </div>
+          <button class="btn btn--block" type="submit">Start the conversation</button>
+        </form>
+      </div>
     </div>
-  </div>
-</section>
-
-<section class="section section--alt section--center" aria-labelledby="form-title">
-  <div class="container">
-    <h2 id="form-title">Start the conversation</h2>
-    <p class="lead">Tell us a little about your project and we will get back to you.</p>
-    <!--
-      FORM SETUP: this form is not connected to anything yet.
-      Replace action="thank-you.html" with your form handler's address
-      (your website host's form service, a form provider, or your own server)
-      and change method to "post". See README.md.
-    -->
-    <form class="form" action="thank-you.html" method="get">
-      <div class="form-row">
-        <div class="field">
-          <label for="name">Name <span class="req">(required)</span></label>
-          <input id="name" name="name" type="text" autocomplete="name" required>
-        </div>
-        <div class="field">
-          <label for="email">Email <span class="req">(required)</span></label>
-          <input id="email" name="email" type="email" autocomplete="email" required>
-        </div>
-      </div>
-      <div class="form-row">
-        <div class="field">
-          <label for="phone">Phone</label>
-          <input id="phone" name="phone" type="tel" autocomplete="tel">
-        </div>
-        <div class="field">
-          <label for="location">Where is your project?</label>
-          <input id="location" name="location" type="text">
-        </div>
-      </div>
-      <div class="form-row">
-        <div class="field">
-          <label for="stage">Where are you in the process?</label>
-          <select id="stage" name="stage">
-            <option value="">Choose one</option>
-            <option>I have land and a plan</option>
-            <option>I have land, but no plan</option>
-            <option>I have a plan, but no land</option>
-            <option>I need both</option>
-            <option>I'm just exploring</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="project">What kind of project?</label>
-          <select id="project" name="project">
-            <option value="">Choose one</option>
-            <option>Custom home</option>
-            <option>Semi-custom home</option>
-            <option>Addition or renovation</option>
-            <option>Not sure yet</option>
-          </select>
-        </div>
-      </div>
-      <div class="field">
-        <label for="message">Tell us about your project</label>
-        <textarea id="message" name="message"></textarea>
-      </div>
-      <p class="form-note">We only use your details to reply to you.</p>
-      <div><button class="btn" type="submit">Send message</button></div>
-    </form>
   </div>
 </section>
 </main>
+
 <footer class="site-footer">
-  <div class="container">
+  <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="logo" href="index.html">
-          <img src="images/logo.svg" alt="" width="40" height="40">
+          <img src="images/logo.svg" alt="" width="96" height="40">
           <span>Your Company</span>
         </a>
-        <p>One or two sentences about your company: what you build, where, and for whom.</p>
+        <p>One or two sentences about your company: what you build, how you work and the area you serve.</p>
         <ul class="social">
-          <li><a href="https://www.facebook.com/">Facebook</a></li>
-          <li><a href="https://www.instagram.com/">Instagram</a></li>
-          <li><a href="https://maps.google.com/?q=Your+City">Find us on the map</a></li>
+          <li><a href="https://www.facebook.com/" aria-label="Facebook"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.3" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8.8 14V8.3h1.6l.2-1.7H8.8V5.7c0-.5.2-.8.8-.8h.9V3.4a9 9 0 0 0-1.3-.1c-1.3 0-2.1.8-2.1 2.2v1.1H5.6v1.7h1.5V14" fill="currentColor"/></svg></a></li>
+          <li><a href="https://maps.google.com/?q=Your+City" aria-label="Find us on the map"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.4 4.5-8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 8 4.5 8z" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="8" cy="6.5" r="1.6" fill="currentColor"/></svg></a></li>
         </ul>
       </div>
       <nav aria-label="Quick links">
-        <h2>Quick links</h2>
+        <h2>Quick Links</h2>
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
@@ -159,16 +161,15 @@
       </nav>
       <div>
         <h2>Contact</h2>
-        <ul>
-          <li><a href="mailto:hello@yourcompany.com">hello@yourcompany.com</a></li>
-          <li><a href="tel:+15550100100">(555) 010-0100</a></li>
-          <li>Your City, ST</li>
+        <ul class="contact-list">
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3.5h12v9H2z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="m2 4 6 5 6-5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><a href="mailto:hello@yourcompany.com">hello@yourcompany.com</a></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 2 3 2.6C2.6 7.8 8.2 13.4 13.4 13l.6-2.2-2.8-1.4-1.3 1.3C8 10 6 8 5.3 6.1l1.3-1.3z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><a href="tel:+15550100100">(555) 010-0100</a></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.4 4.5-8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 8 4.5 8z" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="8" cy="6.5" r="1.6" fill="currentColor"/></svg>Your City, ST</li>
         </ul>
       </div>
       <div>
-        <h2>Ready to start?</h2>
-        <p>Tell us about your project.</p>
-        <a class="btn btn--light" href="contact.html">Get in touch</a>
+        <h2 class="footer-cta">Ready to Build?</h2>
+        <a class="btn btn--light" href="contact.html">Let&rsquo;s talk<span class="btn__icon" aria-hidden="true">&#8599;</span></a>
       </div>
     </div>
     <div class="footer-bottom">

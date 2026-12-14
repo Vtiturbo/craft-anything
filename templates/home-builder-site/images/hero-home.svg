@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Home hero photo placeholder">
-  <rect width="1920" height="1080" fill="#8d99a6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Home page hero photo placeholder">
+  <rect width="1920" height="1080" fill="#c9c3b8"/>
   <path d="M0 0L1920 1080M1920 0L0 1080" stroke="#a39c90" stroke-width="2" opacity=".5"/>
   <rect x="2" y="2" width="1916" height="1076" fill="none" stroke="#a39c90" stroke-width="4" stroke-dasharray="16 12"/>
-  <text x="97%" y="70%" text-anchor="end" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#1d2733">Home hero photo</text>
-  <text x="97%" y="70%" dy="48" text-anchor="end" font-family="Arial, sans-serif" font-size="26" fill="#1d2733">Replace: images/hero-home.svg (1920×1080)</text>
+  <text x="50%" y="47%" text-anchor="middle" font-family="Arial, sans-serif" font-size="77" font-weight="700" fill="#3d3a35">Home page hero photo</text>
+  <text x="50%" y="47%" dy="107" text-anchor="middle" font-family="Arial, sans-serif" font-size="46" fill="#3d3a35">Replace: images/hero-home.svg (1920×1080)</text>
 </svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="1080" viewBox="0 0 990 1080" role="img" aria-label="Direct access photo placeholder">
+  <rect width="990" height="1080" fill="#c9c3b8"/>
+  <path d="M0 0L990 1080M990 0L0 1080" stroke="#a39c90" stroke-width="2" opacity=".5"/>
+  <rect x="2" y="2" width="986" height="1076" fill="none" stroke="#a39c90" stroke-width="4" stroke-dasharray="16 12"/>
+  <text x="50%" y="47%" text-anchor="middle" font-family="Arial, sans-serif" font-size="70" font-weight="700" fill="#3d3a35">Direct access photo</text>
+  <text x="50%" y="47%" dy="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" fill="#3d3a35">Replace: images/about-direct.svg (990×1080)</text>
+</svg>

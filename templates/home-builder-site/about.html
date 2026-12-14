@@ -3,147 +3,180 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About | Your Company</title>
-  <meta name="description" content="About Your Company: our story, experience and team.">
+  <title>About Your Company | Your tagline</title>
+  <meta name="description" content="Who Your Company is, who leads it and how you work with clients.">
   <!-- Social sharing preview: replace with your own page title, description and image -->
-  <meta property="og:title" content="About | Your Company">
-  <meta property="og:description" content="About Your Company: our story, experience and team.">
+  <meta property="og:title" content="About Your Company | Your tagline">
+  <meta property="og:description" content="Who Your Company is, who leads it and how you work with clients.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="images/hero-home.svg">
+  <meta property="og:image" content="images/hero-about.svg">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <!-- Fonts: Geist (body) and Lora (quote) from Google Fonts. Remove this to use system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Lora:ital,wght@0,500;1,400&amp;display=swap">
   <link rel="stylesheet" href="css/theme.css">
   <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <div class="container">
-    <a class="logo" href="index.html">
-      <img src="images/logo.svg" alt="" width="40" height="40">
-      <span>Your Company</span>
-    </a>
-    <nav class="main-nav" aria-label="Main">
+  <a class="logo" href="index.html">
+    <img src="images/logo.svg" alt="" width="96" height="40">
+    <span>Your Company</span>
+  </a>
+  <nav class="main-nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" aria-current="page">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="index.html#gallery">Gallery</a></li>
+      <li><a href="index.html#testimonials">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a class="btn btn--brand" href="contact.html">Book a consultation</a></li>
+    </ul>
+  </nav>
+  <details class="menu">
+    <summary aria-label="Menu"><span></span></summary>
+    <nav class="mobile-nav" aria-label="Main">
       <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html" aria-current="page">About</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="index.html#gallery">Gallery</a></li>
-        <li><a href="index.html#testimonials">Testimonials</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a class="btn" href="contact.html">Request a consultation</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" aria-current="page">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="index.html#gallery">Gallery</a></li>
+      <li><a href="index.html#testimonials">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+        <li><a class="btn btn--brand" href="contact.html">Book a consultation</a></li>
       </ul>
     </nav>
-  </div>
+  </details>
 </header>
 <main id="main">
-<section class="hero hero--short" aria-labelledby="hero-title">
-  <img class="hero__img" src="images/hero-about.svg" alt="">
-  <div class="container">
-    <div class="hero__content">
-      <span class="eyebrow">About us</span>
-      <h1 id="hero-title">A headline about your company</h1>
-      <p class="lead">One sentence describing your company and what it stands for.</p>
+<section class="page-hero" aria-labelledby="hero-title">
+  <img class="hero__img" src="images/hero-about.svg" alt="" width="1920" height="800">
+  <div class="wrap">
+    <span class="eyebrow">About Your Company</span>
+    <h1 id="hero-title" class="display">A heading about your company&rsquo;s story</h1>
+    <p class="lead">One sentence: who you are, where you are based and who leads the company.</p>
+  </div>
+</section>
+
+<section class="section--small lines" aria-labelledby="story-title">
+  <div class="wrap">
+    <div class="split">
+      <div class="split__text">
+        <span class="eyebrow">The story behind Your Company</span>
+        <h2 id="story-title" class="title">A heading about where you came from</h2>
+        <div class="muted">
+          <p>How the founder got into building.</p>
+          <p>The experience that followed and the qualifications they earned.</p>
+          <p>Why they started this company and what it focuses on.</p>
+        </div>
+      </div>
+      <img class="photo" src="images/about-story.svg" alt="Describe this photo" width="1100" height="990">
     </div>
   </div>
 </section>
 
-<section class="section" aria-labelledby="story-title">
-  <div class="container prose">
-    <span class="eyebrow">Our story</span>
-    <h2 id="story-title">How the company started</h2>
-    <p>Paragraph one: where the founder comes from and how they got into the trade.</p>
-    <p>Paragraph two: the moment the company was founded and why.</p>
-    <p>Paragraph three: where the company is today.</p>
-  </div>
-</section>
-
-<section class="section section--alt" aria-labelledby="experience-title">
-  <div class="container">
-    <div class="prose">
-      <span class="eyebrow">Experience</span>
-      <h2 id="experience-title">A heading about your track record</h2>
-      <p>Give numbers you can stand behind: projects completed, years in business, types of work.</p>
-      <p>Add anything else that builds trust, such as certifications or awards.</p>
-    </div>
-    <div class="photo-grid">
-      <img src="images/about-1.svg" alt="Describe this photo" loading="lazy" width="1200" height="900">
-      <img src="images/about-2.svg" alt="Describe this photo" loading="lazy" width="1200" height="900">
-      <img src="images/about-3.svg" alt="Describe this photo" loading="lazy" width="1200" height="900">
-      <img src="images/about-4.svg" alt="Describe this photo" loading="lazy" width="1200" height="900">
-    </div>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="access-title">
-  <div class="container prose">
-    <span class="eyebrow">Working with us</span>
-    <h2 id="access-title">A heading about how involved you are</h2>
-    <p>Explain who the client deals with day to day and how you keep them in the loop.</p>
-    <p>A second paragraph with an example of what that looks like in practice.</p>
-  </div>
-</section>
-
-<section class="section section--alt" aria-labelledby="relationships-title">
-  <div class="container">
-    <div class="prose">
-      <span class="eyebrow">Our partners</span>
-      <h2 id="relationships-title">A heading about your trades and suppliers</h2>
-      <p>Describe the people you work with and why that matters for quality and schedule.</p>
-    </div>
-    <div class="photo-grid">
-      <img src="images/gallery-03.svg" alt="Describe this photo" loading="lazy" width="1200" height="900">
-      <img src="images/gallery-06.svg" alt="Describe this photo" loading="lazy" width="1200" height="900">
-      <img src="images/gallery-09.svg" alt="Describe this photo" loading="lazy" width="1200" height="900">
-    </div>
-  </div>
-</section>
-
-<section class="section section--center" aria-labelledby="builder-title">
-  <div class="container">
-    <span class="eyebrow">Your builder</span>
-    <h2 id="builder-title">Your Name</h2>
-    <p class="lead">Serving Your City, ST and the surrounding area.</p>
-    <div class="card credential">
-      <dl>
-        <dt>Name</dt><dd>Your Name</dd>
-        <dt>Role</dt><dd>Owner and builder</dd>
-        <dt>License</dt><dd>#000000, active</dd>
-        <dt>Insured</dt><dd>Yes</dd>
-      </dl>
-    </div>
-  </div>
-</section>
-
-<section class="hero hero--short cta-image" aria-labelledby="cta-title">
-  <img class="hero__img" src="images/cta-background.svg" alt="">
-  <div class="container">
-    <div class="hero__content">
-      <h2 id="cta-title">Let's talk about your project</h2>
-      <p class="lead">A short invitation to get in touch.</p>
-      <div class="btn-row" style="justify-content:center">
-        <a class="btn btn--light" href="contact.html">Contact us</a>
+<section class="section--small" aria-labelledby="experience-title">
+  <div class="wrap">
+    <div class="photo-card">
+      <img src="images/about-experience.svg" alt="Describe this photo" width="900" height="900" loading="lazy">
+      <div class="photo-card__body">
+        <span class="eyebrow">Experience you can build on</span>
+        <h2 id="experience-title" class="title">A heading with your track record</h2>
+        <div class="muted">
+          <p>How many homes or projects you have overseen, and where.</p>
+          <p>When you were licensed and how many builds you have run since.</p>
+          <p>What you bring to every client today.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
+
+<section class="section--small lines" aria-labelledby="direct-title">
+  <div class="wrap">
+    <div class="split">
+      <div class="split__text">
+        <span class="eyebrow">Direct access</span>
+        <h2 id="direct-title" class="title">A heading about who the client works with</h2>
+        <div class="muted">
+          <p>One line that sums up your way of working.</p>
+          <p>Describe how involved you stay: site visits, selections, meetings and answering questions.</p>
+          <p>Why that matters to the client.</p>
+        </div>
+      </div>
+      <img class="photo" src="images/about-direct.svg" alt="Describe this photo" width="990" height="1080" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section--small lines" aria-labelledby="trades-title">
+  <div class="wrap">
+    <div class="split">
+      <div class="split__text">
+        <span class="eyebrow">Built on relationships</span>
+        <h2 id="trades-title" class="title">A heading about your trades and suppliers</h2>
+        <div class="muted">
+          <p>One line about the people behind the work.</p>
+          <p>How long you have worked with your subcontractors and suppliers.</p>
+          <p>Why that history matters to your clients.</p>
+        </div>
+      </div>
+      <img class="photo" src="images/about-relationships.svg" alt="Describe this photo" width="990" height="1080" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section--small lines" aria-labelledby="builder-title">
+  <div class="wrap">
+    <div class="split">
+      <div class="split__text">
+        <span class="eyebrow">Your builder</span>
+        <h2 id="builder-title" class="title">Licensed. Experienced. Local.</h2>
+        <p class="muted">The area you serve, in one sentence.</p>
+      </div>
+      <div class="credential">
+        <span class="credential__label">Your licence type</span>
+        <h3>Your Name</h3>
+        <p class="muted">Licensed since 0000 &middot; License #000000</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section--small" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta">
+      <img src="images/cta-background.svg" alt="" width="1920" height="800" loading="lazy">
+      <div class="cta__text">
+        <h2 id="cta-title" class="display">Ready to talk about your home?</h2>
+        <p>One sentence saying people don&rsquo;t need every detail figured out to get in touch.</p>
+      </div>
+      <a class="btn btn--light" href="contact.html">Start the conversation<span class="btn__icon" aria-hidden="true">&#8599;</span></a>
+    </div>
+  </div>
+</section>
+
 </main>
+
 <footer class="site-footer">
-  <div class="container">
+  <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="logo" href="index.html">
-          <img src="images/logo.svg" alt="" width="40" height="40">
+          <img src="images/logo.svg" alt="" width="96" height="40">
           <span>Your Company</span>
         </a>
-        <p>One or two sentences about your company: what you build, where, and for whom.</p>
+        <p>One or two sentences about your company: what you build, how you work and the area you serve.</p>
         <ul class="social">
-          <li><a href="https://www.facebook.com/">Facebook</a></li>
-          <li><a href="https://www.instagram.com/">Instagram</a></li>
-          <li><a href="https://maps.google.com/?q=Your+City">Find us on the map</a></li>
+          <li><a href="https://www.facebook.com/" aria-label="Facebook"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.3" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8.8 14V8.3h1.6l.2-1.7H8.8V5.7c0-.5.2-.8.8-.8h.9V3.4a9 9 0 0 0-1.3-.1c-1.3 0-2.1.8-2.1 2.2v1.1H5.6v1.7h1.5V14" fill="currentColor"/></svg></a></li>
+          <li><a href="https://maps.google.com/?q=Your+City" aria-label="Find us on the map"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.4 4.5-8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 8 4.5 8z" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="8" cy="6.5" r="1.6" fill="currentColor"/></svg></a></li>
         </ul>
       </div>
       <nav aria-label="Quick links">
-        <h2>Quick links</h2>
+        <h2>Quick Links</h2>
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
@@ -161,16 +194,15 @@
       </nav>
       <div>
         <h2>Contact</h2>
-        <ul>
-          <li><a href="mailto:hello@yourcompany.com">hello@yourcompany.com</a></li>
-          <li><a href="tel:+15550100100">(555) 010-0100</a></li>
-          <li>Your City, ST</li>
+        <ul class="contact-list">
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3.5h12v9H2z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="m2 4 6 5 6-5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><a href="mailto:hello@yourcompany.com">hello@yourcompany.com</a></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 2 3 2.6C2.6 7.8 8.2 13.4 13.4 13l.6-2.2-2.8-1.4-1.3 1.3C8 10 6 8 5.3 6.1l1.3-1.3z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><a href="tel:+15550100100">(555) 010-0100</a></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.4 4.5-8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 8 4.5 8z" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="8" cy="6.5" r="1.6" fill="currentColor"/></svg>Your City, ST</li>
         </ul>
       </div>
       <div>
-        <h2>Ready to start?</h2>
-        <p>Tell us about your project.</p>
-        <a class="btn btn--light" href="contact.html">Get in touch</a>
+        <h2 class="footer-cta">Ready to Build?</h2>
+        <a class="btn btn--light" href="contact.html">Let&rsquo;s talk<span class="btn__icon" aria-hidden="true">&#8599;</span></a>
       </div>
     </div>
     <div class="footer-bottom">

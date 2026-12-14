@@ -5,27 +5,54 @@
    ========================================================================== */
 :root {
   /* Brand colours */
-  --color-primary: #1f3a5f;        /* header, buttons, headings accents */
+  --color-primary: #3f5b4a;          /* label pills, hero buttons, header button */
   --color-primary-contrast: #ffffff; /* text on primary */
-  --color-accent: #b8860b;         /* small labels, highlights */
-  --color-accent-contrast: #ffffff;
+  --color-dark: #171614;             /* dark buttons, footer, text */
+  --color-header: #1c1a17;           /* the floating menu bar */
+  --color-accent: #c08a4a;           /* thin decorative lines: gallery progress, process steps */
 
   /* Neutrals */
-  --color-text: #1d1d1f;
-  --color-text-muted: #4a4f57;
+  --color-text: #171614;
+  --color-text-muted: #54504a;
+  --color-text-on-dark: #f7f6f3;
+  --color-text-on-dark-muted: #d8d2ca;
   --color-bg: #ffffff;
-  --color-bg-alt: #f4f1ec;          /* alternating section background */
-  --color-border: #d9d4cc;
-  --color-overlay: rgba(10, 20, 35, 0.55); /* darkens hero images under text */
+  --color-bg-alt: #f5f3ee;           /* cards, founder section, form fields */
+  --color-border: #d8d2ca;
+  --color-quote-mark: #a8a298;
+  --color-control-border: #8a847b;  /* outlines of form fields and round arrow buttons (3:1 on white) */
+  --color-placeholder: #6f6962;     /* example text inside empty form fields */
+  --color-grid-line: rgba(23, 22, 20, 0.06); /* the faint vertical lines behind white sections */
 
-  /* Fonts (system fonts by default; add a web font in each page <head> if you want one) */
-  --font-heading: Georgia, "Times New Roman", serif;
-  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  /* Photo overlays: keep text on photos readable */
+  --overlay-hero: linear-gradient(72deg, rgba(0, 0, 0, 0.72) 25%, rgba(0, 0, 0, 0.05) 90%);
+  --overlay-top: linear-gradient(rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 18%);
+  --overlay-banner: linear-gradient(90deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.3) 100%);
+  --overlay-center: rgba(0, 0, 0, 0.55);
+
+  /* Fonts. Headings use a bold grotesque; body text a clean sans; the founder quote a serif.
+     The pages load Geist and Lora from Google Fonts (see each page's <head>). To use another
+     heading font, load it in each page's <head> and put its name first in --font-heading. */
+  --font-heading: "Cabinet Grotesk", "Geist", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-body: "Geist", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-quote: "Lora", Georgia, "Times New Roman", serif;
 
   /* Sizes */
-  --max-width: 1200px;
-  --radius: 6px;
-  --space: 1rem;
-  --section-padding: clamp(3rem, 8vw, 6rem);
-  --header-height: 72px;
+  --page-max: 1600px;          /* widest the content gets */
+  --gutter: 50px;              /* space at the left and right of the page */
+  --radius: 4px;
+  --radius-small: 2px;
+  --header-inset: 120px;       /* how far the floating menu bar sits from the page edges */
+  --header-height: 73px;
+  --section-padding: 120px;
+  --section-padding-small: 80px;
+}
+
+@media (max-width: 809px) {
+  :root {
+    --gutter: 15px;
+    --header-inset: 15px;
+    --section-padding: 52px;
+    --section-padding-small: 52px;
+  }
 }
