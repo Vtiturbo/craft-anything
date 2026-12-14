@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="1010" viewBox="0 0 830 1010" role="img" aria-label="Fully custom photo placeholder">
+  <rect width="830" height="1010" fill="#c9c3b8"/>
+  <path d="M0 0L830 1010M830 0L0 1010" stroke="#a39c90" stroke-width="2" opacity=".5"/>
+  <rect x="2" y="2" width="826" height="1006" fill="none" stroke="#a39c90" stroke-width="4" stroke-dasharray="16 12"/>
+  <text x="50%" y="47%" text-anchor="middle" font-family="Arial, sans-serif" font-size="59" font-weight="700" fill="#3d3a35">Fully custom photo</text>
+  <text x="50%" y="47%" dy="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="35" fill="#3d3a35">Replace: images/services-custom.svg (830×1010)</text>
+</svg>

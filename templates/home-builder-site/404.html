@@ -4,67 +4,80 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found | Your Company</title>
-  <meta name="description" content="This page could not be found.">
+  <meta name="description" content="The page may have moved. Try the home page or get in touch.">
   <!-- Social sharing preview: replace with your own page title, description and image -->
   <meta property="og:title" content="Page not found | Your Company">
-  <meta property="og:description" content="This page could not be found.">
+  <meta property="og:description" content="The page may have moved. Try the home page or get in touch.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="images/hero-home.svg">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <!-- Fonts: Geist (body) and Lora (quote) from Google Fonts. Remove this to use system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Lora:ital,wght@0,500;1,400&amp;display=swap">
   <link rel="stylesheet" href="css/theme.css">
   <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <div class="container">
-    <a class="logo" href="index.html">
-      <img src="images/logo.svg" alt="" width="40" height="40">
-      <span>Your Company</span>
-    </a>
-    <nav class="main-nav" aria-label="Main">
+  <a class="logo" href="index.html">
+    <img src="images/logo.svg" alt="" width="96" height="40">
+    <span>Your Company</span>
+  </a>
+  <nav class="main-nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="index.html#gallery">Gallery</a></li>
+      <li><a href="index.html#testimonials">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a class="btn btn--brand" href="contact.html">Book a consultation</a></li>
+    </ul>
+  </nav>
+  <details class="menu">
+    <summary aria-label="Menu"><span></span></summary>
+    <nav class="mobile-nav" aria-label="Main">
       <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="index.html#gallery">Gallery</a></li>
-        <li><a href="index.html#testimonials">Testimonials</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a class="btn" href="contact.html">Request a consultation</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="index.html#gallery">Gallery</a></li>
+      <li><a href="index.html#testimonials">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+        <li><a class="btn btn--brand" href="contact.html">Book a consultation</a></li>
       </ul>
     </nav>
-  </div>
+  </details>
 </header>
 <main id="main">
-<section class="section section--center" aria-labelledby="nf-title">
-  <div class="container prose prose--center">
+<section class="message-page lines" aria-labelledby="msg-title">
+  <div class="wrap center narrow">
     <span class="eyebrow">Error 404</span>
-    <h1 id="nf-title">Page not found</h1>
-    <p class="lead">The page you were looking for has moved or no longer exists.</p>
-    <div class="btn-row" style="justify-content:center">
-      <a class="btn" href="index.html">Back to home</a>
-      <a class="btn btn--outline" href="contact.html">Contact us</a>
-    </div>
+    <h1 id="msg-title" class="display">We can&rsquo;t find that page</h1>
+    <p class="muted">The page may have moved. Try the home page or get in touch.</p>
+    <div class="btn-row" style="justify-content:center"><a class="btn" href="index.html">Home page<span class="btn__icon" aria-hidden="true">&#8599;</span></a><a class="btn btn--light" href="contact.html">Contact us<span class="btn__icon" aria-hidden="true">&#8599;</span></a></div>
   </div>
 </section>
 </main>
+
 <footer class="site-footer">
-  <div class="container">
+  <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="logo" href="index.html">
-          <img src="images/logo.svg" alt="" width="40" height="40">
+          <img src="images/logo.svg" alt="" width="96" height="40">
           <span>Your Company</span>
         </a>
-        <p>One or two sentences about your company: what you build, where, and for whom.</p>
+        <p>One or two sentences about your company: what you build, how you work and the area you serve.</p>
         <ul class="social">
-          <li><a href="https://www.facebook.com/">Facebook</a></li>
-          <li><a href="https://www.instagram.com/">Instagram</a></li>
-          <li><a href="https://maps.google.com/?q=Your+City">Find us on the map</a></li>
+          <li><a href="https://www.facebook.com/" aria-label="Facebook"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.3" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8.8 14V8.3h1.6l.2-1.7H8.8V5.7c0-.5.2-.8.8-.8h.9V3.4a9 9 0 0 0-1.3-.1c-1.3 0-2.1.8-2.1 2.2v1.1H5.6v1.7h1.5V14" fill="currentColor"/></svg></a></li>
+          <li><a href="https://maps.google.com/?q=Your+City" aria-label="Find us on the map"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.4 4.5-8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 8 4.5 8z" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="8" cy="6.5" r="1.6" fill="currentColor"/></svg></a></li>
         </ul>
       </div>
       <nav aria-label="Quick links">
-        <h2>Quick links</h2>
+        <h2>Quick Links</h2>
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
@@ -82,16 +95,15 @@
       </nav>
       <div>
         <h2>Contact</h2>
-        <ul>
-          <li><a href="mailto:hello@yourcompany.com">hello@yourcompany.com</a></li>
-          <li><a href="tel:+15550100100">(555) 010-0100</a></li>
-          <li>Your City, ST</li>
+        <ul class="contact-list">
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3.5h12v9H2z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="m2 4 6 5 6-5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><a href="mailto:hello@yourcompany.com">hello@yourcompany.com</a></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 2 3 2.6C2.6 7.8 8.2 13.4 13.4 13l.6-2.2-2.8-1.4-1.3 1.3C8 10 6 8 5.3 6.1l1.3-1.3z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><a href="tel:+15550100100">(555) 010-0100</a></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.4 4.5-8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 8 4.5 8z" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="8" cy="6.5" r="1.6" fill="currentColor"/></svg>Your City, ST</li>
         </ul>
       </div>
       <div>
-        <h2>Ready to start?</h2>
-        <p>Tell us about your project.</p>
-        <a class="btn btn--light" href="contact.html">Get in touch</a>
+        <h2 class="footer-cta">Ready to Build?</h2>
+        <a class="btn btn--light" href="contact.html">Let&rsquo;s talk<span class="btn__icon" aria-hidden="true">&#8599;</span></a>
       </div>
     </div>
     <div class="footer-bottom">

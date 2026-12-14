@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1410" viewBox="0 0 750 1410" role="img" aria-label="Getting started photo placeholder">
+  <rect width="750" height="1410" fill="#c9c3b8"/>
+  <path d="M0 0L750 1410M750 0L0 1410" stroke="#a39c90" stroke-width="2" opacity=".5"/>
+  <rect x="2" y="2" width="746" height="1406" fill="none" stroke="#a39c90" stroke-width="4" stroke-dasharray="16 12"/>
+  <text x="50%" y="47%" text-anchor="middle" font-family="Arial, sans-serif" font-size="53" font-weight="700" fill="#3d3a35">Getting started photo</text>
+  <text x="50%" y="47%" dy="74" text-anchor="middle" font-family="Arial, sans-serif" font-size="31" fill="#3d3a35">Replace: images/getting-started.svg (750×1410)</text>
+</svg>

@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img" aria-label="Planning photo placeholder">
-  <rect width="1600" height="700" fill="#c9c3b8"/>
-  <path d="M0 0L1600 700M1600 0L0 700" stroke="#a39c90" stroke-width="2" opacity=".5"/>
-  <rect x="2" y="2" width="1596" height="696" fill="none" stroke="#a39c90" stroke-width="4" stroke-dasharray="16 12"/>
-  <text x="50%" y="47%" text-anchor="middle" font-family="Arial, sans-serif" font-size="50" font-weight="700" fill="#3d3a35">Planning photo</text>
-  <text x="50%" y="47%" dy="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#3d3a35">Replace: images/planning.svg (1600×700)</text>
-</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="700" viewBox="0 0 1920 700" role="img" aria-label="Stats banner photo placeholder">
+  <rect width="1920" height="700" fill="#c9c3b8"/>
+  <path d="M0 0L1920 700M1920 0L0 700" stroke="#a39c90" stroke-width="2" opacity=".5"/>
+  <rect x="2" y="2" width="1916" height="696" fill="none" stroke="#a39c90" stroke-width="4" stroke-dasharray="16 12"/>
+  <text x="50%" y="47%" text-anchor="middle" font-family="Arial, sans-serif" font-size="50" font-weight="700" fill="#3d3a35">Stats banner photo</text>
+  <text x="50%" y="47%" dy="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#3d3a35">Replace: images/stats-band.svg (1920×700)</text>
+</svg>
