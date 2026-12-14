@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="800" viewBox="0 0 1920 800" role="img" aria-label="Call-to-action photo placeholder">
+  <rect width="1920" height="800" fill="#8d99a6"/>
+  <path d="M0 0L1920 800M1920 0L0 800" stroke="#a39c90" stroke-width="2" opacity=".5"/>
+  <rect x="2" y="2" width="1916" height="796" fill="none" stroke="#a39c90" stroke-width="4" stroke-dasharray="16 12"/>
+  <text x="97%" y="70%" text-anchor="end" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#1d2733">Call-to-action photo</text>
+  <text x="97%" y="70%" dy="48" text-anchor="end" font-family="Arial, sans-serif" font-size="26" fill="#1d2733">Replace: images/cta-background.svg (1920×800)</text>
+</svg>
